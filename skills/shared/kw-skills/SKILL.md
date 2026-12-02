@@ -15,7 +15,7 @@ Source: `https://github.com/Angael/krzysztof-widacki`, dir `skills/` (local clon
 Sync only skills on this list. Every other local skill is ignored: never upload, list as missing, or propose it.
 
 - shared: `adhd`, `bro`, `great`, `grill-me`, `kw-skills`, `refactors`, `sync`
-- private: `analytics`, `dnd`, `dokploy`
+- private: `analytics`, `dokploy`
 
 Add a skill to the list and upload it only on my explicit command naming that skill (e.g. "upload `x` to my skills"). A general "sync" is not one. Remove a skill from the list only on my command too. If the repo has a skill not on the list, ask before adding or downloading it.
 
