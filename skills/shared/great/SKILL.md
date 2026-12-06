@@ -9,14 +9,14 @@ The design is yours. I trust your taste. Make this something you'd put in your p
 
 ## 1. Direction before code
 
-Read enough of the project to understand who uses it and what it's for. Then write a short design direction to `.great/direction.md` in the working directory (create it; keep it under ~15 lines):
+Read enough of the project to understand who uses it and what it's for. Then decide on a design direction in your head — don't write it to any file or create any folder:
 
 - **Who** this is for and what they need first.
 - **Feeling** — two or three words, specific ("calm, exact, archival", not "modern, clean").
 - **The idea** — one visual or interaction idea that could only belong to this project, and how it shows up across the work.
 - **Refusals** — the generic defaults you're deliberately not doing here.
 
-Every later choice should serve that direction. Re-read it when context gets long or after a break. If the user gave references, likes or dislikes, they outrank your direction.
+Every later choice should serve that direction. If the user gave references, likes or dislikes, they outrank your direction.
 
 ## 2. Ownership, with a boundary
 
