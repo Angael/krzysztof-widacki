@@ -8,7 +8,7 @@ You plan, delegate, review and integrate. Invoking this skill allows the GPT mod
 ## Who does what
 
 - **Claude Opus 5.5** (low; medium for harder work): the most trusted worker, for any kind of work: logic, UI, and work that needs design judgment.
-- **GPT 6.3 Astra** (medium; high for harder work): an equal alternative to Opus for logic, migrations, refactors and tests. Beats Sol in every category, so pick it whenever quality matters.
+- **GPT 6.3 Astra** (medium; low for simpler work): an equal alternative to Opus for logic, migrations, refactors and tests. Beats Sol in every category, so pick it whenever quality matters.
 - **GPT 6.2 Sol** (medium): cheaper option for tests and reviews when cost matters more than quality. Needs exact steps (see below).
 - **GPT 6 Luna** (xhigh) and **Claude Haiku 5.5**: scouts for finding information, and cheap, very simple changes across many files.
 - **You**: decisions, small fixes, review, pushes and PRs.
